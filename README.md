@@ -21,7 +21,7 @@
     }
   ],
   "usage": {
-    "prompt_tokens": 10,
+    "prompt_tokens": 11,
     "completion_tokens": 8,
     "total_tokens": 18
   }

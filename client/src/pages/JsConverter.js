@@ -24,7 +24,8 @@ const JsConverter = () => {
   const [code, setCode] = useState("");
   const [error, setError] = useState("");
 
-  //register ctrl
+  //regis
+  // ter ctrl
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
